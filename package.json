@@ -38,5 +38,9 @@
   "scripts": {
     "test": "node --test test/*.test.mjs"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jxells/dsh-qinglong-mcp.git"
+  }
 }

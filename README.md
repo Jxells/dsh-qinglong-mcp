@@ -52,9 +52,9 @@ node scripts/install.mjs --profile tui   # 或别的 profile
 ### 从 git
 
 ```bash
-node scripts/install.mjs --from git+https://github.com/USER/dsh-qinglong-mcp.git
+node scripts/install.mjs --from git+https://github.com/Jxells/dsh-qinglong-mcp.git
 # 或手动：
-dsh plugin --profile web add git+https://github.com/USER/dsh-qinglong-mcp.git
+dsh plugin --profile web add git+https://github.com/Jxells/dsh-qinglong-mcp.git
 ```
 
 装完重启一次 `dsh`（`~/dsh.sh`），之后改设置就不用再重启了。
