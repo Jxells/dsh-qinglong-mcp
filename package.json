@@ -1,6 +1,6 @@
 {
   "name": "dsh-qinglong-mcp",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "description": "青龙面板 MCP 接入：地址、Client ID/Secret、环境变量名都在插件设置里改，改完即时生效。",
   "type": "module",
