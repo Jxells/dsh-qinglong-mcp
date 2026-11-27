@@ -1,0 +1,6 @@
+# dsh-qinglong-mcp bundle 层：一行挂载插件的宿主半身。
+# 浏览器半身不需要——配置表单由宿主按本插件导出的 Config schema 自动生成，
+# 落在「插件」页面里这一行的配置区（命名空间就是下面的 id）。
+- insert:
+    - id: qinglong-mcp
+      name: 'dsh-qinglong-mcp'

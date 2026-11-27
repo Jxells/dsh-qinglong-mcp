@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qinglong panel bridge",
+    "description": "Exposes the Qinglong panel Open API as MCP tools: list the account pool, fetch one account's cookie by uid or phone number, read and write environment variables. Endpoint and credentials live in the plugin settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

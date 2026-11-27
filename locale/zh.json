@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "青龙面板接入",
+    "description": "读取青龙面板的账号池与环境变量，可按 uid 或手机号取单个账号的 cookie。地址与凭据在插件设置里改。",
+    "detail": "docs/DETAIL.md"
+  }
+}
