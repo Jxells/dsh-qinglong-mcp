@@ -27,6 +27,15 @@ Settings│  Config schema (schemastery)  ──► 表单字段，写入 profil
         └──────────────────────────────────────────────────────────────────┘
 ```
 
+## 设置卡片从哪来
+
+dsh 的「插件」页不会给第三方 bundle 自动生成表单：它只渲染该 bundle 自己注册到 `plugins.bundle.config`
+槽位的卡片（`PluginManagerPage.tsx` 用 `configured = ledger.bundles.has(pkg.name)` 判断）。
+所以本包除宿主半身 `index.js` 外还带一个客户端半身 `client.js`：注册槽位、读
+`ctx.configForms.get('<条目 id>')` 的快照、保存时 `mutate()` 写回 profile 补丁层。
+密钥字段在快照里根本不存在（宿主 `redactSecrets` 会抹掉），所以输入框永远从空值渲染，
+留空即表示不修改。
+
 三个刻意的决定：
 
 1. **不 import 任何 dsh 内部包**（除了 npm 上的 `@deepseek-ai/schemastery`）。
